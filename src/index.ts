@@ -1,0 +1,15 @@
+import express from "express";
+
+const app = express();
+const PORT = 8000;
+
+app.use(express.json());
+
+app.get("/", (_req, res) => {
+  res.json({ message: "Hello from classroom backend!" });
+});
+
+app.listen(PORT, () => {
+  const url = `http://localhost:${PORT}`;
+  console.log(`Server running at ${url}`);
+});
